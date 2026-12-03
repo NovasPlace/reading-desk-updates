@@ -1,6 +1,6 @@
 {
-  "version": "1.9.7",
-  "released": "2026-11-28",
-  "notes": "Goodreads pages make better feeds: Pick items titles each review with its own words and dates it, pages Reading Desk reads on its own leave out reviewers, profile pictures and sign-in links, and the preview offers Pick items yourself when the entries look wrong. Reddit sources can also link RSS entries to the Reddit post instead of the page it shares (Source settings > Content). Get it at readingdeskrss.com/update with the email you bought with, on Gumroad or readingdeskrss.com.",
+  "version": "1.9.8",
+  "released": "2026-12-02",
+  "notes": "Feeds can tell your reader when a source stops updating, Reddit entries can end with their top comments (Source settings > Content), Desk > Read in another app sets up feeds for another reader in one step, and Personalize has a Custom CSS box. All of it is off until you turn it on. Get it at readingdeskrss.com/update with the email you bought with, on Gumroad or readingdeskrss.com.",
   "download": "https://readingdeskrss.com/update"
 }
