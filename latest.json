@@ -1,6 +1,6 @@
 {
-  "version": "1.9.8",
-  "released": "2026-12-02",
-  "notes": "Feeds can tell your reader when a source stops updating, Reddit entries can end with their top comments (Source settings > Content), Desk > Read in another app sets up feeds for another reader in one step, and Personalize has a Custom CSS box. All of it is off until you turn it on. Get it at readingdeskrss.com/update with the email you bought with, on Gumroad or readingdeskrss.com.",
+  "version": "1.9.10",
+  "released": "2026-12-07",
+  "notes": "Update now: from this version on, Reading Desk downloads and installs new versions itself, inside the app, so this is the last update you install by hand. Pages built with Next.js and React, such as Neowin Deals, give one entry per product or story again. Get it at readingdeskrss.com/update with the email you bought with, on Gumroad or readingdeskrss.com.",
   "download": "https://readingdeskrss.com/update"
 }
