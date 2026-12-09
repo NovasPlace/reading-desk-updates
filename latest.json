@@ -1,6 +1,6 @@
 {
-  "version": "1.9.10",
-  "released": "2026-12-07",
-  "notes": "Update now: from this version on, Reading Desk downloads and installs new versions itself, inside the app, so this is the last update you install by hand. Pages built with Next.js and React, such as Neowin Deals, give one entry per product or story again. Get it at readingdeskrss.com/update with the email you bought with, on Gumroad or readingdeskrss.com.",
+  "version": "1.9.11",
+  "released": "2026-12-08",
+  "notes": "The built-in browser is up to date again (Chromium 152.0.7977.169), and the cookies that keep you signed in to its Reddit, X and Pick items windows are now encrypted on disk. From 1.9.10, choose Update now. From an older version, get it at readingdeskrss.com/update with the email you bought with, on Gumroad or readingdeskrss.com.",
   "download": "https://readingdeskrss.com/update"
 }
