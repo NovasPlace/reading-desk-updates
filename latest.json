@@ -1,6 +1,6 @@
 {
-  "version": "1.9.11",
-  "released": "2026-12-08",
-  "notes": "The built-in browser is up to date again (Chromium 152.0.7977.169), and the cookies that keep you signed in to its Reddit, X and Pick items windows are now encrypted on disk. From 1.9.10, choose Update now. From an older version, get it at readingdeskrss.com/update with the email you bought with, on Gumroad or readingdeskrss.com.",
+  "version": "1.9.12",
+  "released": "2026-12-11",
+  "notes": "Reels and other videos from Instagram profiles you follow now play inside the reader, in Instagram's own player, and Instagram photo posts can show every picture of the post. From 1.9.10, choose Update now. From an older version, get it at readingdeskrss.com/update with the email you bought with, on Gumroad or readingdeskrss.com.",
   "download": "https://readingdeskrss.com/update"
 }
