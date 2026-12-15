@@ -1,6 +1,6 @@
 {
-  "version": "1.9.12",
-  "released": "2026-12-11",
-  "notes": "Reels and other videos from Instagram profiles you follow now play inside the reader, in Instagram's own player, and Instagram photo posts can show every picture of the post. From 1.9.10, choose Update now. From an older version, get it at readingdeskrss.com/update with the email you bought with, on Gumroad or readingdeskrss.com.",
+  "version": "1.9.13",
+  "released": "2026-12-15",
+  "notes": "Podcasts now play on your desk: paste a podcast's RSS address, press Play episode, and keep reading while you listen. Each episode remembers where you stopped, and podcasts with very large feeds can be followed. From 1.9.10, choose Update now. From an older version, get it at readingdeskrss.com/update with the email you bought with, on Gumroad or readingdeskrss.com.",
   "download": "https://readingdeskrss.com/update"
 }
